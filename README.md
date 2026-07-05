@@ -103,6 +103,9 @@ Data Analytics · ML · NLP · AI
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakshmi-TU&layout=compact&theme=tokyonight&hide_border=true" height="165" style="max-width:100%;"/>
 
 
+
+<img src="https://github-profile-trophy.vercel.app/?username=Lakshmi-TU&theme=tokyonight&no-frame=true&row=1&column=6" width="100%"/>
+
 </div>
 
 <br/>
@@ -210,7 +213,7 @@ My research into ML for social good — from drug risk classification to detecti
 
 <div align="center">
 
-<a href="[https://linkedin.com/in/lakshmi-t-u](https://www.linkedin.com/in/lakshmi-t-u-b922162ab/)">
+<a href="https://www.linkedin.com/in/lakshmi-t-u-b922162ab/">
   <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:lakshmi.unnikrishnan26@gmail.com">
