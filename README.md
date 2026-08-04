@@ -24,7 +24,7 @@
 
 ## About Me
 
-I'm Lakshmi — an aspiring **Data Analyst** based in Kerala, India, currently graduated in **MSc in Computer Science (Data Analytics)** at Mahatma Gandhi University (2024–2026).
+I'm Lakshmi — an aspiring **Data Analyst** based in Kerala, India, graduated in **MSc in Computer Science (Data Analytics)** at Mahatma Gandhi University (2024–2026).
 
 I work at the intersection of **data analytics, machine learning, and NLP**, with a strong grounding in Python and a growing portfolio of applied ML projects — from behavioral prediction models to healthcare and IoT systems. My published research on NLP-based drug risk classification reflects my interest in using ML to solve real-world, socially relevant problems.
 
@@ -40,7 +40,7 @@ I'm currently looking for opportunities in **Data Analytics, Business Intelligen
 
 **🎓 Education**
 MSc Computer Science (Data Analytics)
-Mahatma Gandhi University · 2024–2026
+Mahatma Gandhi University · 2024–2026 <br>
 Secured 4th position (Rank) in Mahatma Gandhi University, Kottayam
 
 **📍 Location**
